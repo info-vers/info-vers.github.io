@@ -3,31 +3,300 @@ layout: single
 classes: wide
 ---
 
+<link rel="stylesheet" href="{{ '/assets/css/mentorship-hub.css' | relative_url }}">
+
+<style>
+  .book-reader .book-page {
+    display: none;
+  }
+
+  .book-reader .book-page.is-active {
+    display: grid;
+  }
+
+  .page__title {
+    color: #FFFFFF;
+    font-size: 2.35rem;
+    line-height: 1.12;
+  }
+
+  .book-reader__header {
+    margin-bottom: 1.25rem;
+  }
+
+  .story-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 0.75rem 0 1rem;
+  }
+
+  .story-tab {
+    min-height: 34px;
+    padding: 0.45rem 0.75rem;
+    border: 1px solid rgba(103, 205, 181, 0.55);
+    border-radius: 6px;
+    background: transparent;
+    color: #67CDB5;
+    font-size: 0.82rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .story-tab.is-active {
+    background: #67CDB5;
+    color: #0f172a;
+  }
+
+  .story-section {
+    display: none;
+  }
+
+  .story-section.is-active {
+    display: block;
+  }
+
+  .story-section__title {
+    display: block;
+    width: fit-content;
+    margin: 0 0 1rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 3px solid #67CDB5;
+    color: #67CDB5;
+  }
+
+  .book-reader.is-full-reading .story-section {
+    display: none;
+  }
+
+  .book-reader.is-full-reading .story-section.is-active {
+    display: block;
+  }
+
+  .book-reader__chapter-title {
+    display: block;
+    width: fit-content;
+    margin: 1rem 0 0.75rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 3px solid #67CDB5;
+    color: #67CDB5;
+    font-size: 1.35rem;
+    line-height: 1.35;
+  }
+
+  .book-reader__mode-button {
+    display: flex;
+    width: fit-content;
+    align-items: center;
+    min-height: 34px;
+    margin: 0;
+    padding: 0.45rem 0.75rem;
+    border: 1px solid #d99a72;
+    border-radius: 6px;
+    background: transparent;
+    color: #f4d7b5;
+    font-size: 0.82rem;
+    line-height: 1;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .book-reader__mode-button:hover,
+  .book-reader__mode-button[aria-pressed="true"] {
+    background: #d99a72;
+    color: #0f172a;
+  }
+
+  .book-reader.is-full-reading .book-page {
+    display: grid;
+    margin-bottom: 2.5rem;
+  }
+
+  .book-reader.is-full-reading .book-reader__progress,
+  .book-reader.is-full-reading .book-reader__controls {
+    display: none;
+  }
+
+  .book-reader__progress {
+    width: 100%;
+    height: 6px;
+    background: rgba(217, 154, 114, 0.15);
+    border-radius: 999px;
+    overflow: hidden;
+  }
+
+  .book-reader__progress-bar {
+    display: block;
+    height: 100%;
+    background: #d99a72;
+  }
+
+  .book-page {
+    grid-template-columns: minmax(0, 1.65fr) minmax(280px, 0.75fr);
+    gap: 1.5rem;
+    align-items: start;
+  }
+
+  .book-page.is-text-long {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .book-page__title {
+    grid-column: 1 / -1;
+    margin: 0 0 0.25rem;
+    color: #FFD166;
+    font-size: 1.45rem;
+    line-height: 1.3;
+  }
+
+  .book-page__dialogue {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .dialogue-line {
+    margin: 0;
+  }
+
+  .dialogue-speaker {
+    margin-right: 0.25rem;
+  }
+
+  .dialogue-speaker--bobo {
+    color: #d99a72;
+  }
+
+  .dialogue-speaker--tuti {
+    color: #91b9e6;
+  }
+
+  .book-page__image-wrap {
+    width: 100%;
+  }
+
+  .book-page__image {
+    display: block;
+    width: 100%;
+    max-width: 720px;
+    aspect-ratio: 1 / 1;
+    margin: 0 auto;
+    object-fit: contain;
+  }
+
+  .book-page__text {
+    max-width: 720px;
+    font-size: clamp(1rem, 1.15vw, 1.22rem);
+    line-height: 1.55;
+  }
+
+  .book-page.is-text-long .book-page__text {
+    max-width: 780px;
+    margin: 0 auto;
+  }
+
+  .book-reader__controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 1.5rem;
+  }
+
+  @media (max-width: 760px) {
+    .page__title {
+      font-size: 1.75rem;
+    }
+
+    .book-reader__chapter-title {
+      margin-top: 0.75rem;
+      font-size: 1.15rem;
+    }
+
+    .book-reader__mode-button {
+      min-height: 32px;
+      font-size: 0.78rem;
+    }
+
+    .book-page__title {
+      font-size: 1.25rem;
+    }
+
+    .book-page,
+    .book-page.is-text-long {
+      grid-template-columns: 1fr;
+    }
+
+    .book-page__title {
+      grid-column: 1;
+    }
+
+    .book-page__image {
+      max-width: 100%;
+    }
+
+    .book-page__text {
+      max-width: 100%;
+      font-size: 1rem;
+      text-align: left;
+    }
+  }
+</style>
+
 <div class="book-reader" data-book-reader>
-  {% assign pages = page.book_pages %}
-  {% if pages and pages.size > 0 %}
+  {% assign stories = page.stories %}
+  {% if stories and stories.size > 0 %}
     <div class="book-reader__header">
-      <p class="eyebrow">Citește la rând</p>
-      <h2>{{ page.book_title | default: page.title }}</h2>
+      <button type="button" class="book-reader__mode-button" data-reading-mode="full" aria-pressed="false">
+        Citește la rând
+      </button>
+
+      <div class="story-tabs" aria-label="Alege povestea">
+        {% for story in stories %}
+          <button type="button" class="story-tab {% if forloop.first %}is-active{% endif %}" data-story-index="{{ forloop.index0 }}">
+            Povestea {{ forloop.index }}
+          </button>
+        {% endfor %}
+      </div>
+
       <div class="book-reader__progress">
         <span id="book-progress-bar" class="book-reader__progress-bar"></span>
       </div>
     </div>
 
-    {% for page_item in pages %}
-      <article class="book-page {% if forloop.first %}is-active{% endif %}" data-page-index="{{ forloop.index0 }}">
-        <div class="book-page__image-wrap">
-          <img src="{{ page_item.image }}" alt="{{ page.title }} page {{ forloop.index }}" class="book-page__image" />
-        </div>
-        <div class="book-page__text">
-          <p>{{ page_item.text }}</p>
-        </div>
-      </article>
+    {% for story in stories %}
+      <section class="story-section {% if forloop.first %}is-active{% endif %}" data-story-index="{{ forloop.index0 }}">
+        <h3 class="story-section__title">{{ story.title }}</h3>
+        {% for page_item in story.pages %}
+          <article class="book-page {% if forloop.first %}is-active{% endif %}" data-page-index="{{ forloop.index0 }}">
+            {% if page_item.title %}
+              <h3 class="book-page__title">{{ page_item.title }}</h3>
+            {% endif %}
+            <div class="book-page__image-wrap">
+              <img src="{{ page_item.image }}" alt="{{ story.title }} - {{ page_item.title }}" class="book-page__image" />
+            </div>
+            <div class="book-page__text">
+              {% if page_item.dialogue %}
+                <div class="book-page__dialogue">
+                  {% for line in page_item.dialogue %}
+                    <p class="dialogue-line">
+                      <strong class="dialogue-speaker dialogue-speaker--{{ line.speaker | downcase }}">{{ line.speaker }}:</strong>
+                      <span>{{ line.text }}</span>
+                    </p>
+                  {% endfor %}
+                </div>
+              {% elsif page_item.text %}
+                <p>{{ page_item.text }}</p>
+              {% endif %}
+            </div>
+          </article>
+        {% endfor %}
+      </section>
     {% endfor %}
 
     <div class="book-reader__controls">
       <button class="book-reader__nav" data-direction="prev" type="button">⬅️ Înapoi</button>
-      <span class="book-reader__counter"><span id="book-current-page">1</span> / <span id="book-total-pages">{{ pages.size }}</span></span>
+      <span class="book-reader__counter"><span id="book-current-page">1</span> / <span id="book-total-pages"></span></span>
       <button class="book-reader__nav" data-direction="next" type="button">Înainte ➡️</button>
     </div>
   {% else %}
@@ -36,3 +305,5 @@ classes: wide
     </div>
   {% endif %}
 </div>
+
+<script src="{{ '/assets/js/book-reader.js' | relative_url }}"></script>
