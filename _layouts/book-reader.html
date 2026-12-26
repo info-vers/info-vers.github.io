@@ -190,6 +190,261 @@ classes: wide
     line-height: 1.55;
   }
 
+  .book-page__text-line {
+    margin: 0 0 0.6rem;
+  }
+
+  .story-sheet {
+    grid-column: 1 / -1;
+    width: 100%;
+    max-width: 860px;
+    margin: 0 auto;
+    color: #f3efe9;
+  }
+
+  .story-sheet h3 {
+    display: none;
+  }
+
+  .story-sheet__image {
+    display: block;
+    width: 100%;
+    max-height: 360px;
+    margin: 0.75rem auto 1.25rem;
+    object-fit: contain;
+  }
+
+  .book-page[data-kind] {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .book-page[data-kind] > .book-page__image-wrap {
+    display: none;
+  }
+
+  .story-sheet__subtitle {
+    margin: 0.15rem 0 1.25rem;
+    color: #67CDB5;
+    font-weight: 700;
+  }
+
+  .story-atlas {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem 0.75rem;
+    margin: 0 0 1.25rem;
+  }
+
+  .story-atlas__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .story-atlas__number {
+    display: inline-grid;
+    width: 28px;
+    height: 28px;
+    margin-bottom: -8px;
+    place-items: center;
+    border-radius: 50%;
+    background: #245b9e;
+    color: white;
+    font-weight: 800;
+    z-index: 1;
+  }
+
+  .story-atlas__icon {
+    min-height: 72px;
+    display: grid;
+    place-items: center;
+    font-size: 2.65rem;
+  }
+
+  .story-atlas__label {
+    min-height: 2.4em;
+    font-weight: 800;
+  }
+
+  .story-atlas__list,
+  .story-quiz,
+  .story-challenge__answers {
+    margin: 0;
+  }
+
+  .story-atlas__list {
+    padding-left: 1.35rem;
+  }
+
+  .story-atlas__list li {
+    margin-bottom: 0.45rem;
+  }
+
+  .story-atlas__list li::marker {
+    color: #91b9e6;
+  }
+
+  .story-atlas__list strong {
+    color: #91b9e6;
+  }
+
+  .story-flow {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(90px, 1fr));
+    grid-template-areas:
+      "input input input input input"
+      "memory process process process storage"
+      ". output output output .";
+    gap: 1.25rem 0.75rem;
+    align-items: center;
+    margin: 1.25rem 0;
+  }
+
+  .story-flow__box {
+    min-height: 74px;
+    display: grid;
+    place-items: center;
+    padding: 0.7rem;
+    border: 2px solid;
+    border-radius: 10px;
+    text-align: center;
+  }
+
+  .story-flow__input { grid-area: input; width: 220px; justify-self: center; border-color: #2874c7; }
+  .story-flow__memory { grid-area: memory; border-color: #c79023; }
+  .story-flow__process { grid-area: process; border-color: #d84d69; }
+  .story-flow__storage { grid-area: storage; border-color: #7451b7; }
+  .story-flow__output { grid-area: output; width: 220px; justify-self: center; border-color: #38a174; }
+
+  .story-flow__box strong {
+    display: block;
+  }
+
+  .story-sheet__highlight {
+    margin: 1.25rem 0;
+    padding: 1rem;
+    border: 1px solid rgba(217, 154, 114, 0.35);
+    border-radius: 8px;
+    background: rgba(217, 154, 114, 0.12);
+    color: #f3efe9;
+  }
+
+  .story-sheet__footnote {
+    margin: 1.25rem 0 0;
+    color: #91b9e6;
+    font-size: 0.82rem;
+  }
+
+  .story-sheet__note {
+    margin: 1.25rem 0 0;
+    padding: 1rem;
+    border-radius: 8px;
+    background: rgba(145, 185, 230, 0.12);
+    color: #f3efe9;
+  }
+
+  .story-quiz__intro {
+    margin: 0.15rem 0 1rem;
+  }
+
+  .story-quiz__question {
+    margin: 1rem 0;
+  }
+
+  .story-quiz__question h4 {
+    margin: 0 0 0.55rem;
+    color: #91b9e6;
+  }
+
+  .story-quiz__choices {
+    display: grid;
+    gap: 0.35rem;
+  }
+
+  .story-quiz__choice {
+    display: flex;
+    gap: 0.55rem;
+    color: #f3efe9;
+  }
+
+  .story-quiz__choice input {
+    accent-color: #245b9e;
+  }
+
+  .story-quiz__score {
+    margin: 1.25rem 0 0;
+  }
+
+  .story-quiz__image {
+    display: block;
+    max-width: 360px;
+    width: 100%;
+    height: auto;
+    margin: 0.75rem auto 0;
+    object-fit: contain;
+  }
+
+  .story-challenge__intro {
+    margin: 0.25rem 0 1.25rem;
+  }
+
+  .story-challenge__badge {
+    display: grid;
+    justify-items: center;
+    margin: 1.5rem auto;
+    text-align: center;
+  }
+
+  .story-challenge__badge-icon {
+    display: grid;
+    width: 220px;
+    height: 220px;
+    place-items: center;
+  }
+
+  .story-challenge__badge-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .story-challenge__answers,
+  .story-challenge__badge span,
+  .story-challenge__badge strong {
+    color: #f3efe9;
+  }
+
+  .story-challenge__answers {
+    padding-left: 1.35rem;
+  }
+
+  @media (max-width: 760px) {
+    .story-atlas {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .story-flow {
+      grid-template-columns: 1fr;
+      grid-template-areas:
+        "input"
+        "memory"
+        "process"
+        "storage"
+        "output";
+    }
+
+    .story-flow__input,
+    .story-flow__output {
+      width: 100%;
+    }
+
+    .story-challenge__badge-icon {
+      width: 170px;
+      height: 170px;
+    }
+  }
+
   .book-page.is-text-long .book-page__text {
     max-width: 780px;
     margin: 0 auto;
@@ -268,13 +523,76 @@ classes: wide
       <section class="story-section {% if forloop.first %}is-active{% endif %}" data-story-index="{{ forloop.index0 }}">
         <h3 class="story-section__title">{{ story.title }}</h3>
         {% for page_item in story.pages %}
-          <article class="book-page {% if forloop.first %}is-active{% endif %}" data-page-index="{{ forloop.index0 }}">
+          <article class="book-page {% if forloop.first %}is-active{% endif %}" data-page-index="{{ forloop.index0 }}"{% if page_item.kind %} data-kind="{{ page_item.kind }}"{% endif %}>
             {% if page_item.title %}
               <h3 class="book-page__title">{{ page_item.title }}</h3>
             {% endif %}
-            <div class="book-page__image-wrap">
-              <img src="{{ page_item.image }}" alt="{{ story.title }} - {{ page_item.title }}" class="book-page__image" />
-            </div>
+            {% unless page_item.kind %}
+              <div class="book-page__image-wrap">
+                <img src="{{ page_item.image }}" alt="{{ story.title }} - {{ page_item.title }}" class="book-page__image" />
+              </div>
+            {% endunless %}
+            {% if page_item.kind == "atlas" %}
+              <div class="story-sheet">
+                <h3>{{ page_item.title }}</h3>
+                {% if page_item.subtitle %}<p class="story-sheet__subtitle">{{ page_item.subtitle }}</p>{% endif %}
+                {% if page_item.image %}<img class="story-sheet__image" src="{{ page_item.image }}" alt="{{ page_item.title }}">{% endif %}
+                <ol class="story-atlas__list">
+                  {% for item in page_item.items %}<li><strong>{{ item.title }}</strong>. {{ item.text }}</li>{% endfor %}
+                </ol>
+              </div>
+            {% elsif page_item.kind == "flowchart" %}
+              <div class="story-sheet">
+                <h3>{{ page_item.title }}</h3>
+                {% if page_item.subtitle %}<p class="story-sheet__subtitle">{{ page_item.subtitle }}</p>{% endif %}
+                {% if page_item.image %}<img class="story-sheet__image" src="{{ page_item.image }}" alt="{{ page_item.title }}">{% endif %}
+                {% if page_item.highlight %}<p class="story-sheet__highlight">{{ page_item.highlight }}</p>{% endif %}
+                {% if page_item.normal_text %}<p>{{ page_item.normal_text }}</p>{% endif %}
+                {% if page_item.text_lines %}{% for text_line in page_item.text_lines %}<p>{{ text_line }}</p>{% endfor %}{% endif %}
+                {% if page_item.footnote %}<p class="story-sheet__footnote">{{ page_item.footnote }}</p>{% endif %}
+                {% if page_item.note %}<p class="story-sheet__note">{{ page_item.note }}</p>{% endif %}
+              </div>
+            {% elsif page_item.kind == "quiz" %}
+              <div class="story-sheet">
+                <h3>{{ page_item.title }}</h3>
+                {% if page_item.subtitle %}<p class="story-sheet__subtitle">{{ page_item.subtitle }}</p>{% endif %}
+                {% if page_item.intro %}<p class="story-quiz__intro">{{ page_item.intro }}</p>{% endif %}
+                <div class="story-quiz">
+                  {% for question in page_item.questions %}
+                    <section class="story-quiz__question">
+                      <h4>{{ forloop.index }}. {{ question.text }}</h4>
+                      <div class="story-quiz__choices">
+                        {% for choice in question.choices %}
+                          <label class="story-quiz__choice"><input type="radio" name="question-{{ forloop.parentloop.index }}"> <span>{{ choice }}</span></label>
+                        {% endfor %}
+                      </div>
+                    </section>
+                  {% endfor %}
+                </div>
+                <p class="story-quiz__score">Punctajul meu: ______ / {{ page_item.points_total }}</p>
+                {% if page_item.score_text %}<p>{{ page_item.score_text }}</p>{% endif %}
+                {% if page_item.image %}<img class="story-quiz__image" src="{{ page_item.image }}" alt="Cerculețele de marcare a punctajului">{% endif %}
+              </div>
+            {% elsif page_item.kind == "challenge" %}
+              <div class="story-sheet">
+                <h3>{{ page_item.title }}</h3>
+                {% for text_line in page_item.text_lines %}<p class="story-challenge__intro">{{ text_line }}</p>{% endfor %}
+                <div class="story-challenge__badge">
+                  <div class="story-challenge__badge-icon">
+                    {% if page_item.badge_image %}<img src="{{ page_item.badge_image }}" alt="{{ page_item.badge_title }}">{% elsif page_item.badge_icon %}<span>{{ page_item.badge_icon }}</span>{% endif %}
+                  </div>
+                  <h3>Insigna „{{ page_item.badge_title }}”</h3>
+                  <strong style="color:#1b61aa">{{ page_item.badge_congrats }}</strong>
+                  <span>{{ page_item.badge_rule }}</span>
+                </div>
+                {% if page_item.answers %}
+                  <strong>Răspunsuri pentru verificare</strong>
+                  <ol class="story-challenge__answers">
+                    {% for answer in page_item.answers %}<li>{{ answer }}</li>{% endfor %}
+                  </ol>
+                {% endif %}
+              </div>
+            {% else %}
             <div class="book-page__text">
               {% if page_item.dialogue %}
                 <div class="book-page__dialogue">
@@ -285,10 +603,15 @@ classes: wide
                     </p>
                   {% endfor %}
                 </div>
+              {% elsif page_item.text_lines %}
+                {% for text_line in page_item.text_lines %}
+                  <p class="book-page__text-line">{{ text_line }}</p>
+                {% endfor %}
               {% elsif page_item.text %}
                 <p>{{ page_item.text }}</p>
               {% endif %}
             </div>
+            {% endif %}
           </article>
         {% endfor %}
       </section>

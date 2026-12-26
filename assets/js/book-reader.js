@@ -22,6 +22,16 @@ document.addEventListener('DOMContentLoaded', () => {
     if (text && text.textContent.trim().length > 220) {
       page.classList.add('is-text-long');
     }
+
+    page.querySelectorAll('.book-page__text-line').forEach((line) => {
+      const match = line.textContent.match(/^\s*(Bobo|Tuti):\s*/);
+      if (!match) return;
+
+      const speaker = match[1];
+      const textContent = line.textContent.slice(match[0].length);
+      line.classList.add('dialogue-line');
+      line.innerHTML = `<strong class="dialogue-speaker dialogue-speaker--${speaker.toLowerCase()}">${speaker}:</strong> <span>${textContent}</span>`;
+    });
   });
 
   const updateReader = () => {
