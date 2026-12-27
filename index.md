@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "About Me"
+title: "Despre mine / About me"
 permalink: /
 author_profile: false
 classes: wide
@@ -242,7 +242,7 @@ classes: wide
     border-left: 1px solid rgba(217, 154, 114, 0.24);
   }
 
-  .cv-kicker {
+  .cv-language .cv-kicker {
     margin: 0;
     color: #d99a72;
     font-size: 0.9rem;
@@ -259,12 +259,12 @@ classes: wide
     color: rgba(243, 239, 233, 0.9);
   }
 
-  .cv-header__meta {
+  .cv-language .cv-header__meta {
     display: flex;
     flex-wrap: wrap;
     gap: 0.45rem 1rem;
     margin: 1rem 0 0;
-    color: rgba(243, 239, 233, 0.72);
+    color: #d99a72;
     font-size: 0.9rem;
     font-weight: 600;
   }
