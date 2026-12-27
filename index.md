@@ -10,10 +10,14 @@ classes: wide
   <header class="cv-header">
     <div class="cv-columns cv-header__kickers">
       <div class="cv-language" lang="ro">
-        <p class="cv-kicker">Mentor de informatică • Educator • Creator digital</p>
+        <p class="cv-kicker">-> Mentor de informatică</p>
+        <p class="cv-kicker">-> Educator</p> 
+        <p class="cv-kicker">-> Creator digital</p>
       </div>
       <div class="cv-language" lang="en">
-        <p class="cv-kicker">Computer Science Mentor • Educator • Creative Technologist</p>
+        <p class="cv-kicker">-> Computer Science Mentor</p> 
+        <p class="cv-kicker">-> Educator</p> 
+        <p class="cv-kicker">-> Creative Technologist</p>
       </div>
     </div>
     <h1>InfoVers</h1>
@@ -23,26 +27,11 @@ classes: wide
         <p class="cv-header__meta">România <span>La distanță / Online</span><span>Mentorat • Predare • Proiectare de proiecte</span></p>
       </div>
       <div class="cv-language" lang="en">
-        <p class="cv-role">I help students build real coding projects, confidence, and skills for the future.</p>
+        <p class="cv-role">I help students build real coding projects, confidence, and skills for the future. I also help them prepare for exams.</p>
         <p class="cv-header__meta">Romania <span>Remote / Online</span><span>Mentorship • Teaching • Project Design</span></p>
       </div>
     </div>
   </header>
-
-  <section class="cv-section" aria-label="Profile / Profil">
-    <div class="cv-section__titles">
-      <h2 lang="ro">Profil</h2>
-      <h2 lang="en">Profile</h2>
-    </div>
-    <div class="cv-columns">
-      <div class="cv-language" lang="ro">
-        <p>Sprijin elevii și familiile printr-un proces structurat de învățare a informaticii, bazat pe proiecte. Îmbin mentoratul, explicațiile clare și exercițiul practic, pentru ca elevii să-și transforme curiozitatea în proiecte tehnice relevante, cu încredere.</p>
-      </div>
-      <div class="cv-language" lang="en">
-        <p>I support students and families through structured, project-based learning in computer science. My work combines mentoring, clear explanations, and hands-on practice so learners can turn curiosity into meaningful technical projects with confidence.</p>
-      </div>
-    </div>
-  </section>
 
   <section class="cv-section" aria-label="Experience / Experiență">
     <div class="cv-section__titles">
@@ -51,132 +40,22 @@ classes: wide
     </div>
     <div class="cv-timeline">
       <article class="cv-job">
-        <p class="cv-job__period">2023 — Present <span> / </span> 2023 — Prezent</p>
         <div class="cv-columns">
           <div class="cv-language" lang="ro">
-            <h3>Mentor de informatică</h3>
-            <p class="cv-job__meta">Activitate independentă / mentorat individual</p>
+            <h3>Inginer Programator</h3>
             <ul>
-              <li>Îi ghidez pe elevi în învățarea programării, a gândirii algoritmice și a lucrului pe proiecte.</li>
-              <li>Construiesc parcursuri de învățare structurate pentru începători, liceeni și pregătirea pentru facultate.</li>
-              <li>Dezvolt portofolii, mini-aplicații și provocări interactive care transformă conceptele în rezultate concrete.</li>
+              <p>De mai mult de 30 de ani, dezvoltator de software C/C++ în diverse industrii, pentru: Electric Film, Technosoft, Wirtek, Altran, Capgemini și Bosch.
+              Mamă mândră a doi băieți foarte deștepți.</p>
             </ul>
           </div>
           <div class="cv-language" lang="en">
-            <h3>Computer Science Mentor</h3>
-            <p class="cv-job__meta">Independent / Private Mentorship</p>
+            <h3>Software Engineer</h3>
             <ul>
-              <li>Guide students through coding fundamentals, algorithmic thinking, and project-based learning.</li>
-              <li>Design structured learning paths for beginners, high school learners, and university preparation.</li>
-              <li>Create portfolios, mini-apps, and interactive challenges that turn concepts into real outcomes.</li>
+              <p>C/C++ Software Developer with 30+ years of experience across diverse industries, having worked for Electric Film, Technosoft, Wirtek, Altran, Capgemini and Bosch.</p>
             </ul>
           </div>
         </div>
       </article>
-
-      <article class="cv-job">
-        <p class="cv-job__period">2021 — 2023</p>
-        <div class="cv-columns">
-          <div class="cv-language" lang="ro">
-            <h3>Sprijin academic și îndrumare tehnică</h3>
-            <p class="cv-job__meta">Rezolvarea problemelor • Logică • Pregătire pentru examene</p>
-            <ul>
-              <li>Îi ajut pe elevi să-și dezvolte raționamentul logic, abilitățile de depanare și încrederea la examene.</li>
-              <li>Ofer sprijin pentru pregătirea la programare și informatică teoretică.</li>
-              <li>Construiesc planuri de studiu personalizate, axate pe claritate, consecvență și progres măsurabil.</li>
-            </ul>
-          </div>
-          <div class="cv-language" lang="en">
-            <h3>Academic Support &amp; Technical Coaching</h3>
-            <p class="cv-job__meta">Problem Solving • Logic • Exam Preparation</p>
-            <ul>
-              <li>Help students improve logical reasoning, debugging skills, and confidence in exams.</li>
-              <li>Support preparation in programming and theoretical computer science.</li>
-              <li>Build personalized study plans focused on clarity, consistency, and measurable progress.</li>
-            </ul>
-          </div>
-        </div>
-      </article>
-
-      <article class="cv-job">
-        <p class="cv-job__period">2019 — 2021</p>
-        <div class="cv-columns">
-          <div class="cv-language" lang="ro">
-            <h3>Programare creativă și conținut educațional</h3>
-            <p class="cv-job__meta">Ateliere • Proiecte • Povești</p>
-            <ul>
-              <li>Am creat conținut digital educațional pentru copii, îmbinând poveștile cu noțiuni de programare.</li>
-              <li>Am dezvoltat cărți interactive și experiențe de învățare care fac subiectele tehnice mai accesibile.</li>
-              <li>Am creat materiale de învățare adaptate diferitelor vârste și stiluri de învățare.</li>
-            </ul>
-          </div>
-          <div class="cv-language" lang="en">
-            <h3>Creative Coding &amp; Educational Content</h3>
-            <p class="cv-job__meta">Workshops • Projects • Storytelling</p>
-            <ul>
-              <li>Created educational digital content for children, combining storytelling and coding concepts.</li>
-              <li>Developed interactive books and learning experiences that make technical topics approachable.</li>
-              <li>Created learning materials adapted to different ages and learning styles.</li>
-            </ul>
-          </div>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section class="cv-section" aria-label="Education / Educație">
-    <div class="cv-section__titles">
-      <h2 lang="ro">Educație</h2>
-      <h2 lang="en">Education</h2>
-    </div>
-    <div class="cv-columns">
-      <div class="cv-language" lang="ro">
-        <div class="cv-education">
-          <div class="cv-education__item">
-            <strong>Informatică / Educație tehnologică</strong>
-            <span>Studiu individual, practică de mentorat și dezvoltarea de proiecte aplicate</span>
-          </div>
-          <div class="cv-education__item">
-            <strong>Învățare continuă</strong>
-            <span>Algoritmi, dezvoltare web, programare creativă, UX și predare centrată pe elev</span>
-          </div>
-        </div>
-      </div>
-      <div class="cv-language" lang="en">
-        <div class="cv-education">
-          <div class="cv-education__item">
-            <strong>Computer Science / Technology Education</strong>
-            <span>Self-directed learning, mentoring practice, and applied project development</span>
-          </div>
-          <div class="cv-education__item">
-            <strong>Continuous Learning</strong>
-            <span>Algorithms, web development, creative coding, UX, and student-centered teaching</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="cv-section" aria-label="Skills / Competențe">
-    <div class="cv-section__titles">
-      <h2 lang="ro">Competențe</h2>
-      <h2 lang="en">Skills</h2>
-    </div>
-    <div class="cv-columns">
-      <div class="cv-language" lang="ro">
-        <div class="cv-skills">
-          <span>Python</span><span>JavaScript</span><span>HTML / CSS</span><span>Algoritmi</span>
-          <span>Rezolvarea problemelor</span><span>Mentorat</span><span>Proiectare de proiecte</span>
-          <span>Structurarea programei</span><span>UX pentru învățare</span><span>Povești creative</span>
-        </div>
-      </div>
-      <div class="cv-language" lang="en">
-        <div class="cv-skills">
-          <span>Python</span><span>JavaScript</span><span>HTML / CSS</span><span>Algorithms</span>
-          <span>Problem Solving</span><span>Mentoring</span><span>Project Design</span>
-          <span>Curriculum Structure</span><span>UX for Learning</span><span>Creative Storytelling</span>
-        </div>
-      </div>
     </div>
   </section>
 
