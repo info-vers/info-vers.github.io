@@ -178,9 +178,9 @@ stories:
       - title: "Sa incepem!"
         image: "/assets/images/carti/programarea-de-la-mic-la-mare/povestea-2/pagina-1.png"
         text_lines:
-          - "Bobo: Prima și prima dată, va trebui să aflăm cum funcționează un computer și cum putem să-i transmitem ce vrem să facă."
+          - "Bobo: Prima și prima dată, va trebui să aflăm cum funcționează, cum gândește un computer și cum putem să-i transmitem ce vrem să facă."
           - "Tuti: Ce?! Computerul are creier?! E om?!"
-          - "Bobo: Ha-ha, nuuu! Computerul e o mașinărie. Mașinăria are mai multe componente care lucrează împreună atunci când primește energie electrică. Și fiecare componentă are treaba ei."
+          - "Bobo: Ha-ha, nuuu! Computerul e o mașinărie. Mașinăria are mai multe părți componente care lucrează împreună atunci când primește energie electrică. Și fiecare componentă are treaba ei."
           - "Bobo: Uite, Tuti, mai știi circuitul acela cu trenulețul pe care l-ai construit cu tata?"
       - title: "Computerul din jucării"
         image: "/assets/images/carti/programarea-de-la-mic-la-mare/povestea-2/pagina-2.png"
@@ -196,7 +196,7 @@ stories:
       - title: "O misiune pentru trenuleț"
         image: "/assets/images/carti/programarea-de-la-mic-la-mare/povestea-2/pagina-3.png"
         text_lines:
-          - "Bobo construi trei stații de-a lungul circuitului. Tuti aduse câteva cuburi colorate și le așeză lângă prima stație."
+          - "Bobo a construit trei stații de-a lungul circuitului. Tuti a adus câteva cuburi colorate și le-a așezat lângă prima stație."
           - "Bobo: Să ne imaginăm că avem o fabrică de turnuri. Trenulețul trebuie să transporte cuburile până la fabrică, acolo construim un turn, iar apoi îl trimitem la ultima stație."
           - "Tuti: Eu vreau un turn roșu cu albastru!"
           - "Bobo: Perfect! Tu încarci cuburile, iar eu construiesc turnul."
@@ -206,7 +206,7 @@ stories:
       - title: "Călătorie în interiorul computerului"
         image: "/assets/images/carti/programarea-de-la-mic-la-mare/povestea-2/pagina-4.png"
         text_lines:
-          - "Cei doi frați închiseră ochii. Camera începu să crească, iar ei deveniră din ce în ce mai mici."
+          - "Cei doi frați au închis ochii. Camera a început să crească, iar ei au devenit din ce în ce mai mici."
           - "Șinele trenulețului se transformară în drumuri luminoase, cuburile în mici pachete de informații, iar stațiile în clădiri uriașe."
           - "Tuti: Woooow! Suntem în computer?"
           - "Bobo: În computerul nostru imaginar!"
@@ -214,7 +214,7 @@ stories:
         image: "/assets/images/carti/programarea-de-la-mic-la-mare/povestea-2/pagina-5.png"
         text_lines:
           - "Bobo: Aceasta este fabrica noastră de turnuri. Într-un computer, componenta care execută instrucțiuni și prelucrează informații se numește procesor."
-          - "Tuti: Adică el e creierul?"
+          - "Tuti: Adică el e creierul - dar care nu e creier?"
           - "Bobo: Îi putem spune așa, ca să ne fie mai ușor să înțelegem. Dar procesorul nu gândește ca un om. El execută instrucțiuni."
           - "Tuti: Și dacă îi spun să construiască un castel?"
           - "Bobo: Trebuie să primească instrucțiuni pe care le poate executa pentru a-l construi."
@@ -243,7 +243,7 @@ stories:
           - "Tuti: Și informațiile circulă pe drumuri?"
           - "Bobo: Da, putem să ne imaginăm așa. În realitate, informațiile circulă prin circuite electronice."
       - title: "A cincea descoperire – Energia electrică"
-        image: "/assets/images/carti/programarea-de-la-mic-la-mare/povestea-2/pagina-9.png"
+        image: "/assets/images/carti/programarea-de-la-mic-la-mare/povestea-2/pagina-9.png?v=faba3bf"
         text_lines:
           - "Dintr-odată, trenulețul se opri din nou."
           - "Bobo: Nu mai are energie!"
@@ -252,11 +252,11 @@ stories:
           - "Tuti: Eu primesc energie de la biscuiți!"
           - "Bobo: Da, dar să nu încerci să hrănești computerul cu biscuiți!"
       - title: "Cum vorbim cu un computer?"
-        image: "/assets/images/carti/programarea-de-la-mic-la-mare/povestea-2/pagina-10.png"
+        image: "/assets/images/carti/programarea-de-la-mic-la-mare/povestea-2/pagina-10.png?v=faba3bf"
         text_lines:
           - "Bobo: Acum că știm câte ceva despre interiorul computerului, hai să vedem cum îi transmitem ce vrem să facă."
           - "Tuti: Computerule, desenează-mi un dinozaur!"
-          - "Bobo: Vom folosi mouse-ul și tastatura. Ele sunt dispozitive de intrare. Prin ele transmitem informații computerului."
+          - "Bobo: Nu asa. Vom folosi mouse-ul și tastatura. Ele sunt dispozitive de intrare. Prin ele transmitem informații computerului."
           - "Tuti: Și ecranul?"
           - "Bobo: Ecranul este un dispozitiv de ieșire. Prin el, computerul ne arată informații și rezultate."
       - title: "Misterul celor două cifre"
@@ -269,7 +269,7 @@ stories:
           - "Tuti: Și dinozaurul meu?"
           - "Bobo: Și dinozaurul tău!"
       - title: "Exploratorii computerului"
-        image: "/assets/images/carti/programarea-de-la-mic-la-mare/povestea-2/pagina-12.png"
+        image: "/assets/images/carti/programarea-de-la-mic-la-mare/povestea-2/pagina-12.png?v=faba3bf"
         text_lines:
           - "Tuti privi desenul de pe ecran, apoi trenulețul de pe podea."
           - "Tuti: Bobo, eu vreau să învăț limba computerului!"
@@ -310,7 +310,7 @@ stories:
             text: "Monitorul și difuzoarele ne permit să primim informații de la computer."
       - title: "Cum lucrează toate acestea împreună?"
         kind: flowchart
-        image: "/assets/images/carti/programarea-de-la-mic-la-mare/povestea-2/pagina-14.png"
+        image: "/assets/images/carti/programarea-de-la-mic-la-mare/povestea-2/pagina-14.png?v=faba3bf"
         subtitle: "Harta informațiilor"
         input: "INTRARE"
         memory: "MEMORIE\nRAM"
@@ -322,7 +322,7 @@ stories:
         footnote: "Schema este simplificată, pentru a înțelege mai ușor rolurile componentelor."
       - title: "Misiunea micului programator"
         kind: quiz
-        image: "/assets/images/carti/programarea-de-la-mic-la-mare/povestea-2/pagina-15.png"
+        image: "/assets/images/carti/programarea-de-la-mic-la-mare/povestea-2/pagina-15.png?v=faba3bf"
         subtitle: "Exploratorul computerului"
         intro: "Încercuiește răspunsul corect. Fiecare răspuns corect valorează 2 puncte. Adună 10 puncte pentru a câștiga insigna!"
         points_total: 10
