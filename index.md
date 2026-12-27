@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "About Me | Despre mine"
+title: "About Me"
 permalink: /
 author_profile: false
 classes: wide
@@ -8,56 +8,51 @@ classes: wide
 
 <div class="cv-shell">
   <header class="cv-header">
-    <h1>InfoVers</h1>
-    <div class="cv-columns cv-header__columns">
-      <div class="cv-language" lang="en">
-        <p class="cv-language__label">English</p>
-        <p class="cv-kicker">Computer Science Mentor • Educator • Creative Technologist</p>
-        <p class="cv-role">I help students build real coding projects, confidence, and skills for the future.</p>
-        <p class="cv-header__meta">Romania <span>Remote / Online</span><span>Mentorship • Teaching • Project Design</span></p>
-      </div>
+    <div class="cv-columns cv-header__kickers">
       <div class="cv-language" lang="ro">
-        <p class="cv-language__label">Română</p>
         <p class="cv-kicker">Mentor de informatică • Educator • Creator digital</p>
+      </div>
+      <div class="cv-language" lang="en">
+        <p class="cv-kicker">Computer Science Mentor • Educator • Creative Technologist</p>
+      </div>
+    </div>
+    <h1>InfoVers</h1>
+    <div class="cv-columns cv-header__details">
+      <div class="cv-language" lang="ro">
         <p class="cv-role">Îi ajut pe elevi să construiască proiecte reale de programare, să capete încredere și să-și dezvolte competențe pentru viitor.</p>
         <p class="cv-header__meta">România <span>La distanță / Online</span><span>Mentorat • Predare • Proiectare de proiecte</span></p>
+      </div>
+      <div class="cv-language" lang="en">
+        <p class="cv-role">I help students build real coding projects, confidence, and skills for the future.</p>
+        <p class="cv-header__meta">Romania <span>Remote / Online</span><span>Mentorship • Teaching • Project Design</span></p>
       </div>
     </div>
   </header>
 
   <section class="cv-section" aria-label="Profile / Profil">
     <div class="cv-section__titles">
-      <h2 lang="en">Profile</h2>
       <h2 lang="ro">Profil</h2>
+      <h2 lang="en">Profile</h2>
     </div>
     <div class="cv-columns">
-      <div class="cv-language" lang="en">
-        <p>I support students and families through structured, project-based learning in computer science. My work combines mentoring, clear explanations, and hands-on practice so learners can turn curiosity into meaningful technical projects with confidence.</p>
-      </div>
       <div class="cv-language" lang="ro">
         <p>Sprijin elevii și familiile printr-un proces structurat de învățare a informaticii, bazat pe proiecte. Îmbin mentoratul, explicațiile clare și exercițiul practic, pentru ca elevii să-și transforme curiozitatea în proiecte tehnice relevante, cu încredere.</p>
+      </div>
+      <div class="cv-language" lang="en">
+        <p>I support students and families through structured, project-based learning in computer science. My work combines mentoring, clear explanations, and hands-on practice so learners can turn curiosity into meaningful technical projects with confidence.</p>
       </div>
     </div>
   </section>
 
   <section class="cv-section" aria-label="Experience / Experiență">
     <div class="cv-section__titles">
-      <h2 lang="en">Experience</h2>
       <h2 lang="ro">Experiență</h2>
+      <h2 lang="en">Experience</h2>
     </div>
     <div class="cv-timeline">
       <article class="cv-job">
         <p class="cv-job__period">2023 — Present <span> / </span> 2023 — Prezent</p>
         <div class="cv-columns">
-          <div class="cv-language" lang="en">
-            <h3>Computer Science Mentor</h3>
-            <p class="cv-job__meta">Independent / Private Mentorship</p>
-            <ul>
-              <li>Guide students through coding fundamentals, algorithmic thinking, and project-based learning.</li>
-              <li>Design structured learning paths for beginners, high school learners, and university preparation.</li>
-              <li>Create portfolios, mini-apps, and interactive challenges that turn concepts into real outcomes.</li>
-            </ul>
-          </div>
           <div class="cv-language" lang="ro">
             <h3>Mentor de informatică</h3>
             <p class="cv-job__meta">Activitate independentă / mentorat individual</p>
@@ -67,21 +62,21 @@ classes: wide
               <li>Dezvolt portofolii, mini-aplicații și provocări interactive care transformă conceptele în rezultate concrete.</li>
             </ul>
           </div>
+          <div class="cv-language" lang="en">
+            <h3>Computer Science Mentor</h3>
+            <p class="cv-job__meta">Independent / Private Mentorship</p>
+            <ul>
+              <li>Guide students through coding fundamentals, algorithmic thinking, and project-based learning.</li>
+              <li>Design structured learning paths for beginners, high school learners, and university preparation.</li>
+              <li>Create portfolios, mini-apps, and interactive challenges that turn concepts into real outcomes.</li>
+            </ul>
+          </div>
         </div>
       </article>
 
       <article class="cv-job">
         <p class="cv-job__period">2021 — 2023</p>
         <div class="cv-columns">
-          <div class="cv-language" lang="en">
-            <h3>Academic Support &amp; Technical Coaching</h3>
-            <p class="cv-job__meta">Problem Solving • Logic • Exam Preparation</p>
-            <ul>
-              <li>Help students improve logical reasoning, debugging skills, and confidence in exams.</li>
-              <li>Support preparation in programming and theoretical computer science.</li>
-              <li>Build personalized study plans focused on clarity, consistency, and measurable progress.</li>
-            </ul>
-          </div>
           <div class="cv-language" lang="ro">
             <h3>Sprijin academic și îndrumare tehnică</h3>
             <p class="cv-job__meta">Rezolvarea problemelor • Logică • Pregătire pentru examene</p>
@@ -91,21 +86,21 @@ classes: wide
               <li>Construiesc planuri de studiu personalizate, axate pe claritate, consecvență și progres măsurabil.</li>
             </ul>
           </div>
+          <div class="cv-language" lang="en">
+            <h3>Academic Support &amp; Technical Coaching</h3>
+            <p class="cv-job__meta">Problem Solving • Logic • Exam Preparation</p>
+            <ul>
+              <li>Help students improve logical reasoning, debugging skills, and confidence in exams.</li>
+              <li>Support preparation in programming and theoretical computer science.</li>
+              <li>Build personalized study plans focused on clarity, consistency, and measurable progress.</li>
+            </ul>
+          </div>
         </div>
       </article>
 
       <article class="cv-job">
         <p class="cv-job__period">2019 — 2021</p>
         <div class="cv-columns">
-          <div class="cv-language" lang="en">
-            <h3>Creative Coding &amp; Educational Content</h3>
-            <p class="cv-job__meta">Workshops • Projects • Storytelling</p>
-            <ul>
-              <li>Created educational digital content for children, combining storytelling and coding concepts.</li>
-              <li>Developed interactive books and learning experiences that make technical topics approachable.</li>
-              <li>Created learning materials adapted to different ages and learning styles.</li>
-            </ul>
-          </div>
           <div class="cv-language" lang="ro">
             <h3>Programare creativă și conținut educațional</h3>
             <p class="cv-job__meta">Ateliere • Proiecte • Povești</p>
@@ -115,6 +110,15 @@ classes: wide
               <li>Am creat materiale de învățare adaptate diferitelor vârste și stiluri de învățare.</li>
             </ul>
           </div>
+          <div class="cv-language" lang="en">
+            <h3>Creative Coding &amp; Educational Content</h3>
+            <p class="cv-job__meta">Workshops • Projects • Storytelling</p>
+            <ul>
+              <li>Created educational digital content for children, combining storytelling and coding concepts.</li>
+              <li>Developed interactive books and learning experiences that make technical topics approachable.</li>
+              <li>Created learning materials adapted to different ages and learning styles.</li>
+            </ul>
+          </div>
         </div>
       </article>
     </div>
@@ -122,22 +126,10 @@ classes: wide
 
   <section class="cv-section" aria-label="Education / Educație">
     <div class="cv-section__titles">
-      <h2 lang="en">Education</h2>
       <h2 lang="ro">Educație</h2>
+      <h2 lang="en">Education</h2>
     </div>
     <div class="cv-columns">
-      <div class="cv-language" lang="en">
-        <div class="cv-education">
-          <div class="cv-education__item">
-            <strong>Computer Science / Technology Education</strong>
-            <span>Self-directed learning, mentoring practice, and applied project development</span>
-          </div>
-          <div class="cv-education__item">
-            <strong>Continuous Learning</strong>
-            <span>Algorithms, web development, creative coding, UX, and student-centered teaching</span>
-          </div>
-        </div>
-      </div>
       <div class="cv-language" lang="ro">
         <div class="cv-education">
           <div class="cv-education__item">
@@ -150,22 +142,27 @@ classes: wide
           </div>
         </div>
       </div>
+      <div class="cv-language" lang="en">
+        <div class="cv-education">
+          <div class="cv-education__item">
+            <strong>Computer Science / Technology Education</strong>
+            <span>Self-directed learning, mentoring practice, and applied project development</span>
+          </div>
+          <div class="cv-education__item">
+            <strong>Continuous Learning</strong>
+            <span>Algorithms, web development, creative coding, UX, and student-centered teaching</span>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
   <section class="cv-section" aria-label="Skills / Competențe">
     <div class="cv-section__titles">
-      <h2 lang="en">Skills</h2>
       <h2 lang="ro">Competențe</h2>
+      <h2 lang="en">Skills</h2>
     </div>
     <div class="cv-columns">
-      <div class="cv-language" lang="en">
-        <div class="cv-skills">
-          <span>Python</span><span>JavaScript</span><span>HTML / CSS</span><span>Algorithms</span>
-          <span>Problem Solving</span><span>Mentoring</span><span>Project Design</span>
-          <span>Curriculum Structure</span><span>UX for Learning</span><span>Creative Storytelling</span>
-        </div>
-      </div>
       <div class="cv-language" lang="ro">
         <div class="cv-skills">
           <span>Python</span><span>JavaScript</span><span>HTML / CSS</span><span>Algoritmi</span>
@@ -173,27 +170,34 @@ classes: wide
           <span>Structurarea programei</span><span>UX pentru învățare</span><span>Povești creative</span>
         </div>
       </div>
+      <div class="cv-language" lang="en">
+        <div class="cv-skills">
+          <span>Python</span><span>JavaScript</span><span>HTML / CSS</span><span>Algorithms</span>
+          <span>Problem Solving</span><span>Mentoring</span><span>Project Design</span>
+          <span>Curriculum Structure</span><span>UX for Learning</span><span>Creative Storytelling</span>
+        </div>
+      </div>
     </div>
   </section>
 
   <section class="cv-section">
     <div class="cv-section__titles">
-      <h2 lang="en">Highlights</h2>
       <h2 lang="ro">Puncte forte</h2>
+      <h2 lang="en">Highlights</h2>
     </div>
     <div class="cv-columns">
-      <div class="cv-language" lang="en">
-        <ul class="cv-highlights">
-          <li>Project-based learning that keeps students motivated and accountable.</li>
-          <li>A clear path from beginner logic to portfolio-ready projects.</li>
-          <li>Support for academic confidence, structured learning, and real-world problem solving.</li>
-        </ul>
-      </div>
       <div class="cv-language" lang="ro">
         <ul class="cv-highlights">
           <li>Învățare prin proiecte care îi menține pe elevi motivați și implicați.</li>
           <li>Un parcurs clar, de la logica pentru începători la proiecte gata de inclus în portofoliu.</li>
           <li>Sprijin pentru încredere academică, învățare structurată și rezolvarea problemelor din viața reală.</li>
+        </ul>
+      </div>
+      <div class="cv-language" lang="en">
+        <ul class="cv-highlights">
+          <li>Project-based learning that keeps students motivated and accountable.</li>
+          <li>A clear path from beginner logic to portfolio-ready projects.</li>
+          <li>Support for academic confidence, structured learning, and real-world problem solving.</li>
         </ul>
       </div>
     </div>
@@ -212,8 +216,12 @@ classes: wide
     border-bottom: 1px solid rgba(217, 154, 114, 0.24);
   }
 
+  .cv-header__kickers {
+    margin-bottom: 0.8rem;
+  }
+
   .cv-header h1 {
-    margin: 0 0 1.5rem;
+    margin: 0 0 0.5rem;
     font-size: clamp(2.6rem, 5vw, 4.5rem);
     line-height: 1;
   }
@@ -229,47 +237,19 @@ classes: wide
     min-width: 0;
   }
 
-  .cv-section .cv-language::before {
-    display: block;
-    margin-bottom: 0.55rem;
-    color: #d99a72;
-    font-size: 0.68rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-  }
-
-  .cv-section .cv-language[lang="en"]::before {
-    content: "English";
-  }
-
-  .cv-section .cv-language[lang="ro"]::before {
-    content: "Română";
-  }
-
   .cv-language + .cv-language {
     padding-left: 2rem;
     border-left: 1px solid rgba(217, 154, 114, 0.24);
   }
 
-  .cv-language__label {
-    display: inline-block;
-    margin: 0 0 0.8rem;
-    padding: 0.3rem 0.65rem;
-    border: 1px solid rgba(217, 154, 114, 0.3);
-    border-radius: 999px;
-    color: #f4d7b5;
-    font-size: 0.72rem;
+  .cv-kicker {
+    margin: 0;
+    color: #d99a72;
+    font-size: 0.9rem;
     font-weight: 700;
     letter-spacing: 0.08em;
+    line-height: 1.5;
     text-transform: uppercase;
-  }
-
-  .cv-kicker {
-    margin: 0 0 0.65rem;
-    color: #d99a72;
-    font-size: 0.78rem;
-    font-weight: 700;
   }
 
   .cv-role {
@@ -312,7 +292,7 @@ classes: wide
     line-height: 1.8;
   }
 
-  .cv-language > p:not(.cv-language__label):not(.cv-kicker):not(.cv-role):not(.cv-header__meta) {
+  .cv-language > p:not(.cv-kicker):not(.cv-role):not(.cv-header__meta) {
     margin: 0;
   }
 
@@ -404,6 +384,10 @@ classes: wide
     .cv-section__titles {
       grid-template-columns: 1fr;
       gap: 1rem;
+    }
+
+    .cv-header__kickers {
+      gap: 0.5rem;
     }
 
     .cv-language + .cv-language {
